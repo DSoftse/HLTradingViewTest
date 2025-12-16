@@ -165,3 +165,6 @@ keys/
 *.njsproj
 *.sln
 *.sw?
+
+# AI History
+.specstory
